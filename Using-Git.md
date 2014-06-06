@@ -25,8 +25,8 @@ Official git homepage - [http://git-scm.com/](http://git-scm.com/)<br>
 The Git Reference - [http://git-scm.com/docs/](http://git-scm.com/docs/)<br>
 Learn about types of git workflows - [https://www.atlassian.com/git/workflows](https://www.atlassian.com/git/workflows)<br>
 Try out git - [https://try.github.io/levels/1/challenges/1](https://try.github.io/levels/1/challenges/1) [Note this does not use gitflow]<br>
-A great plain-English description of git (video) - [Jessica Kerr "Git Happens"](http://www.youtube.com/watch?v=Dv8I_kfrFWw)
-Git for Humans, difficult to hear, but it seems like a good video -[http://www.youtube.com/watch?v=gp6v7AXQQTY](http://www.youtube.com/watch?v=gp6v7AXQQTY)
+A great plain-English description of git (video) - [Jessica Kerr "Git Happens"](http://www.youtube.com/watch?v=Dv8I_kfrFWw)<br>
+Git for Humans, difficult to hear, but it seems like a good video -[http://www.youtube.com/watch?v=gp6v7AXQQTY](http://www.youtube.com/watch?v=gp6v7AXQQTY)<br>
 
 ## How to Start Developing
 Initialize your development environment:
