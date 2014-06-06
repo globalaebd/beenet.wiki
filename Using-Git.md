@@ -15,13 +15,15 @@ Git is a distributed revision control and source code management system. Git all
 
 You need to learn Git and gitflow on your own. The rest of the document is a supplemental review.
 
-Video- using gitflow
+The original gitflow article - [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
+Official gitflow documentation - [https://github.com/nvie/gitflow](https://github.com/nvie/gitflow)
+A video on gitflow - [http://vimeo.com/16018419](http://vimeo.com/16018419)
 
+Official git homepage - [http://git-scm.com/](http://git-scm.com/)
+The Git Reference - [http://git-scm.com/docs/](http://git-scm.com/docs/)
+Learn about types of git workflows - [https://www.atlassian.com/git/workflows](https://www.atlassian.com/git/workflows)
+Try out git - [https://try.github.io/levels/1/challenges/1](https://try.github.io/levels/1/challenges/1) [Note this does not use gitflow]
 
-Git Reference - http://git-scm.com/docs/
-Official git homepage - http://git-scm.com/
-
-{{anchor|Foo}}
 ## How to Start Developing
 Initialize your development environment:
 ### 1. Install Git and gitflow
