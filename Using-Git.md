@@ -73,56 +73,57 @@ $git flow stop feature YourBranch<br>
 
 
 ## Git Basics
-Git allows for parallel lines of development by working with branches, which are instances of the source code, which may be past versions, or divergent versions of the code in the source files.
-For example you may be on the master branch and the text in README.txt is:
+Git allows for parallel lines of development by working with branches, which are instances of the source code, which may be past versions, or divergent versions of the code in the source files.<br>
+For example you may be on the master branch and the text in README.txt is:<br>
 “This is Master branch text”
 
-A developer could switch branches by typing:
-git checkout feature/AnotherBranch
+A developer could switch branches by typing:<br>
+git checkout feature/AnotherBranch<br>
 
-then, if they looked inside README.txt they would see the text
-“This is the NEWER branch text”
+then, if they looked inside README.txt they would see the text<br>
+“This is the NEWER branch text”<br>
 
 It is important to know that git stores a full copy of all the contents from a branch on your local machine when you use a git pull command. This copy came from the remote development server, called by default origin. 
 
-When you want to work on a feature you would pull the latest version of that branch from the server, if it exists, like so:
+When you want to work on a feature you would pull the latest version of that branch from the server, if it exists, like so:<br>
 git pull [Branch name, eg. feature/AnotherBranch, master, or develop]
 
 git pull is a downloading process that loads the latest version of that branch onto your local machine (it will be encoded inside a hidden (on Windows) .git folder).
 
-You would then switch into that branch by using:
+You would then switch into that branch by using:<br>
 git checkout [Branch name]
 
 When you switch into a branch, you will see the files in your folder changed to match how they look in the version from that branch. The folder that has these files is called your Working Directory. Like any folder, the working directory lets you manually edit any file you want. 
 
-So you are editing some files, doing some coding, adding some graphics, etc. and you reach a good saving point, or sharing point. Now is a time to take a snapshot of your Working Directory and add it to the head,  that is the latest version of a given branch. You thus would commit your changes to that branch.
-You type:
-git commit -m “A message about what you did goes here”
+So you are editing some files, doing some coding, adding some graphics, etc. and you reach a good saving point, or sharing point. Now is a time to take a snapshot of your Working Directory and add it to the head,  that is the latest version of a given branch. You thus would commit your changes to that branch.<br>
+You type:<br>
+git commit -m “A message about what you did goes here”<br>
 
-This saves a version of what you did to the head of the branch you are currently in. 
-Type git status to find out if you need to add or remove files that your current branch thinks are relevant from your working directory.
-For example, if you created a new file, README_AGAIN.txt in a text editor and saved it in your working directory, you would have to type:
-git add README_AGAIN.txt
-or git add .             (to add all new files at once)
-or you may need to git rm [Filename] to remove a file if a file has been deleted from the origin version of the branch you pulled. 
-You do the git add __ or git rm __ before the git commit, and git will complain if there are any problems. Again, it never hurts to run git status.
+This saves a version of what you did to the head of the branch you are currently in. <br>
+Type git status to find out if you need to add or remove files that your current branch thinks are relevant from your working directory.<br>
+For example, if you created a new file, README_AGAIN.txt in a text editor and saved it in your working directory, you would have to type:<br>
+git add README_AGAIN.txt<br>
+or git add .             (to add all new files at once)<br>
+or you may need to git rm [Filename] to remove a file if a file has been deleted from the origin version of the branch you pulled. <br>
+You do the git add __ or git rm __ before the git commit, and git will complain if there are any problems. <br>
+Again, it never hurts to run git status.<br>
 
 After a git commit, you have saved your version of the source code to the branch on your local computer. But it is neither backed up on the server, nor shared with others yet.
 
-To share a branch with the remote server often named origin you must type.
+To share a branch with the remote server often named origin you must type.<br>
 git push origin [Branch name eg. feature/NewestBranch]
 
-Now some other developer can run: git pull feature/NewestBranch
-to download, then git checkout feature/NewestBranch to populate their working directory with the files the original developer had.
+Now some other developer can run: git pull feature/NewestBranch<br>
+to download, then git checkout feature/NewestBranch to populate their working directory with the files the original developer had.<br>
 
-Now two developers may have full copies of feature/NewestBranch in their working directories. But if they both start making changes, this will lead to conflicts when pushing to the origin. 
-The first person to push will be able to push successfully, but then the second person to push will be behind. The branch will have diverged, and must be merged.
-If you try to push now, you will get an error saying your version of the branch has diverged from the origin. Then you must type either:
-git merge [Branch Name]
-or
-git mergetool [BranchName] – for the graphical version
+Now two developers may have full copies of feature/NewestBranch in their working directories. But if they both start making changes, this will lead to conflicts when pushing to the origin. <br>
+The first person to push will be able to push successfully, but then the second person to push will be behind. The branch will have diverged, and must be merged.<br>
+If you try to push now, you will get an error saying your version of the branch has diverged from the origin. Then you must type either:<br>
+git merge [Branch Name]<br>
+or<br>
+git mergetool [BranchName] – for the graphical version<br>
 
-git merge will add a conflict that makes you pick which version you want, or rewrite both completely. In the text of the file the conflict looks like this:
+git merge will add a conflict that makes you pick which version you want, or rewrite both completely. In the text of the file the conflict looks like this:<br>
 
 `<<<<<<< HEAD`<br>
 `My old text here on line 3`<br>
@@ -130,16 +131,16 @@ git merge will add a conflict that makes you pick which version you want, or rew
 `My NEWWWWW text here on line 3`<br>
 `>>>>>>> BranchName`<br>
 
-You must resolve all these conflicts then do a 
-git commit -m “”
-followed by a 
-git push origin [BranchName]
+You must resolve all these conflicts then do a <br>
+git commit -m “”<br>
+followed by a <br>
+git push origin [BranchName]<br>
 
 ## Gitflow Basics
 We are leveraging a git extension called gitflow. All gitflow does is call standard git commands in highly common sequence.
 
-We have two git version control repositories. One called beenet which as Flask, Python, API, UI, and static webpage elements. The other is moodle and is just for Moodle, and moodle plugins (PHP). 
-The addresses for these are:
+We have two git version control repositories. One called beenet which as Flask, Python, API, UI, and static webpage elements. The other is moodle and is just for Moodle, and moodle plugins (PHP). <br>
+The addresses for these are:<br>
 
-git@beenet.mooo.com:beenet
-git@beenet.mooo.com:moodle
+git@beenet.mooo.com:beenet<br>
+git@beenet.mooo.com:moodle<br>
