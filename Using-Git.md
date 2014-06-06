@@ -12,6 +12,42 @@ This document answers how do we coordinate source code. Another document will fo
 
 Git is a distributed revision control and source code management system. Git allows for complete copies of the source code to reside on each of our development computers, as well as the development server. 
 
+## How to Start Developing
+Initialize your development environment:
+### 1. Install Git and gitflow
+Get 'Git for Windows', aka msysgit. Click the big download button.
+http://msysgit.github.io/
+Install details: http://uncod.in/blog/installing-msysgit-on-windows7/
+
+Do a onetime git configuration:
+git config --global user.name "Your Name"
+git config --global user.email "your_email@email.com"
+Learn about: [[Git Bash commands]]
+
+
+### 2. Generate a .pub file
+[[Creating a .pub file]]
+Send the .pub file to Matthew Zamora at: mzamora@globalaebd.org
+He will notify you when you have read and write access to the repositories. You may then continue with the following:
+
+### 3. Initialize the Project Files
+after mkdir .\MyProject, one could cd .\Myproject. Once inside MyProject one could clone the Git repository:
+git clone git@beenet.mooo.com:beenet   [This assumes the .pub file has been sent to Matthew, and he has enabled your encrypted access]
+
+The first part of git clone is a git init. This adds the .git folder to your current directory. Git then does a number of git pull statements to download the copies of various branches. Also, git clone defines the url used  git@beenet.mooo.com:beenet as the origin, a convenient name for the remote server. 
+
+You then want to run git flow init using all the defaults to setup the gitflow.
+
+After the git clone and git flow init you can:
+git flow start feature YourBranch
+*make changes in the working directory, eg. C:\Stuff\MyProject*
+git status
+git add .
+git status
+git push origin feature/YourBranch ← a push to origin works because clone defined you origin automatically, you can change this origin, or add your own name & url
+git flow stop feature YourBranch
+
+
 ## Git Basics
 Git allows for parallel lines of development by working with branches, which are instances of the source code, which may be past versions, or divergent versions of the code in the source files.
 For example you may be on the master branch and the text in README.txt is:
