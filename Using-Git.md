@@ -29,39 +29,47 @@ A great plain-English description of git (video) - [Jessica Kerr "Git Happens"](
 Git for Humans, difficult to hear, but it seems like a good video -[http://www.youtube.com/watch?v=gp6v7AXQQTY](http://www.youtube.com/watch?v=gp6v7AXQQTY)<br>
 
 ## How to Start Developing
-Initialize your development environment:
+Initialize your development environment. I am using Windows and the instructions are for Windows. Please see the git or gitflow documentation for instructions on installing to other operating systems.
+
 ### 1. Install Git and gitflow
 Get 'Git for Windows', aka msysgit. Click the big download button.
-http://msysgit.github.io/
-Install details: http://uncod.in/blog/installing-msysgit-on-windows7/
+[http://msysgit.github.io/](http://msysgit.github.io/)
+Git for Windows bundles both git, and the gitflow extension together. Furthermore some basic linux command line tools are bundled. Learn about: [[Git Bash commands]]
 
-Do a onetime git configuration:
+Install details: [http://uncod.in/blog/installing-msysgit-on-windows7/](http://uncod.in/blog/installing-msysgit-on-windows7/)
+Note, I find git bash sufficient. You can use windows command line as an alternative.
+
+Do a onetime git configuration for your machine:
 git config --global user.name "Your Name"
 git config --global user.email "your_email@email.com"
-Learn about: [[Git Bash commands]]
 
 
 ### 2. Generate a .pub file
-[[Creating a .pub file]]
+Please see the page - [[Creating a .pub file]]
 Send the .pub file to Matthew Zamora at: mzamora@globalaebd.org
 He will notify you when you have read and write access to the repositories. You may then continue with the following:
 
 ### 3. Initialize the Project Files
-after mkdir .\MyProject, one could cd .\Myproject. Once inside MyProject one could clone the Git repository:
-git clone git@beenet.mooo.com:beenet   [This assumes the .pub file has been sent to Matthew, and he has enabled your encrypted access]
+From Git Bash:
+$cd C:\path\for\project\folder
+$mkdir .\MyProject, one could cd .\Myproject. 
 
-The first part of git clone is a git init. This adds the .git folder to your current directory. Git then does a number of git pull statements to download the copies of various branches. Also, git clone defines the url used  git@beenet.mooo.com:beenet as the origin, a convenient name for the remote server. 
+Once inside MyProject you should clone the Git repository:
+$git clone git@beenet.mooo.com:beenet   [This assumes the .pub file has been sent to Matthew, and he has enabled your encrypted access]
+If you are working on Moodle the repository is git@beenet.mooo.com:moodle, but by default you are not working on this.
 
-You then want to run git flow init using all the defaults to setup the gitflow.
+The first part of git clone is a _git init_. This adds the .git folder to your current directory. Git then does a number of _git pull_ statements to download the copies of various branches. Also, git clone defines the url used  git@beenet.mooo.com:beenet as the origin, a convenient name for the remote server. 
 
-After the git clone and git flow init you can:
-git flow start feature YourBranch
+You then want to run _git flow init_ using all the defaults to setup the gitflow.
+
+After the _git clone_ and _git flow init_ you can:
+$git flow start feature YourBranch
 *make changes in the working directory, eg. C:\Stuff\MyProject*
-git status
-git add .
-git status
-git push origin feature/YourBranch ← a push to origin works because clone defined you origin automatically, you can change this origin, or add your own name & url
-git flow stop feature YourBranch
+$git status
+$git add .
+$git status
+$git push origin feature/YourBranch ← a push to origin works because clone defined you origin automatically, you can change this origin, or add your own name & url
+$git flow stop feature YourBranch
 
 
 ## Git Basics
