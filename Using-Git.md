@@ -1,0 +1,85 @@
+## Developer Introduction
+Hello Developer,
+
+This is an introduction to using Git and gitflow with the BEENet Platform being build by Global AEBD. You may also hear that we are in the BEE DLT development phase (BEE= Boosting Entrepreneurial Empowerment; DLT = Distance Learning and Training).
+
+Please send any questions or comments to:
+Matthew Zamora  - mzamora@globalaebd.org
+
+We are a development team that crosses the geography, timezones, and cultures of the world. Amazing! I look forward to being enriched by everybody's backgrounds and experiences. However we face a number of specific challenges in accommodating this type of development team. Specifically communication, motivation, and coordination. Please appreciate that this is a learning process for us, and we will be trying a number of approaches until we find one that works well for us.
+
+This document answers how do we coordinate source code. Another document will focus on communication and coordination techniques using Trello and e-mail.
+
+Git is a distributed revision control and source code management system. Git allows for complete copies of the source code to reside on each of our development computers, as well as the development server. 
+
+## Git Basics
+Git allows for parallel lines of development by working with branches, which are instances of the source code, which may be past versions, or divergent versions of the code in the source files.
+For example you may be on the master branch and the text in README.txt is:
+“This is Master branch text”
+
+A developer could switch branches by typing:
+git checkout feature/AnotherBranch
+
+then, if they looked inside README.txt they would see the text
+“This is the NEWER branch text”
+
+It is important to know that git stores a full copy of all the contents from a branch on your local machine when you use a git pull command. This copy came from the remote development server, called by default origin. 
+
+When you want to work on a feature you would pull the latest version of that branch from the server, if it exists, like so:
+git pull [Branch name, eg. feature/AnotherBranch, master, or develop]
+
+git pull is a downloading process that loads the latest version of that branch onto your local machine (it will be encoded inside a hidden (on Windows) .git folder).
+
+You would then switch into that branch by using:
+git checkout [Branch name]
+
+When you switch into a branch, you will see the files in your folder changed to match how they look in the version from that branch. The folder that has these files is called your Working Directory. Like any folder, the working directory lets you manually edit any file you want. 
+
+So you are editing some files, doing some coding, adding some graphics, etc. and you reach a good saving point, or sharing point. Now is a time to take a snapshot of your Working Directory and add it to the head,  that is the latest version of a given branch. You thus would commit your changes to that branch.
+You type:
+git commit -m “A message about what you did goes here”
+
+This saves a version of what you did to the head of the branch you are currently in. 
+Type git status to find out if you need to add or remove files that your current branch thinks are relevant from your working directory.
+For example, if you created a new file, README_AGAIN.txt in a text editor and saved it in your working directory, you would have to type:
+git add README_AGAIN.txt
+or git add .             (to add all new files at once)
+or you may need to git rm [Filename] to remove a file if a file has been deleted from the origin version of the branch you pulled. 
+You do the git add __ or git rm __ before the git commit, and git will complain if there are any problems. Again, it never hurts to run git status.
+
+After a git commit, you have saved your version of the source code to the branch on your local computer. But it is neither backed up on the server, nor shared with others yet.
+
+To share a branch with the remote server often named origin you must type.
+git push origin [Branch name eg. feature/NewestBranch]
+
+Now some other developer can run: git pull feature/NewestBranch
+to download, then git checkout feature/NewestBranch to populate their working directory with the files the original developer had.
+
+Now two developers may have full copies of feature/NewestBranch in their working directories. But if they both start making changes, this will lead to conflicts when pushing to the origin. 
+The first person to push will be able to push successfully, but then the second person to push will be behind. The branch will have diverged, and must be merged.
+If you try to push now, you will get an error saying your version of the branch has diverged from the origin. Then you must type either:
+git merge [Branch Name]
+or
+git mergetool [BranchName] – for the graphical version
+
+git merge will add a conflict that makes you pick which version you want, or rewrite both completely. In the text of the file the conflict looks like this:
+
+`<<<<<<< HEAD`<br>
+`My old text here on line 3`<br>
+`=======`<br>
+`My NEWWWWW text here on line 3`<br>
+`>>>>>>> BranchName`<br>
+
+You must resolve all these conflicts then do a 
+git commit -m “”
+followed by a 
+git push origin [BranchName]
+
+## Gitflow Basics
+We are leveraging a git extension called gitflow. All gitflow does is call standard git commands in highly common sequence.
+
+We have two git version control repositories. One called beenet which as Flask, Python, API, UI, and static webpage elements. The other is moodle and is just for Moodle, and moodle plugins (PHP). 
+The addresses for these are:
+
+git@beenet.mooo.com:beenet
+git@beenet.mooo.com:moodle
