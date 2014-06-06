@@ -32,16 +32,16 @@ Git for Humans, difficult to hear, but it seems like a good video -[http://www.y
 Initialize your development environment. I am using Windows and the instructions are for Windows. Please see the git or gitflow documentation for instructions on installing to other operating systems.
 
 ### 1. Install Git and gitflow
-Get 'Git for Windows', aka msysgit. Click the big download button.
-[http://msysgit.github.io/](http://msysgit.github.io/)
+Get 'Git for Windows', aka msysgit. Click the big download button. <br>
+[http://msysgit.github.io/](http://msysgit.github.io/)<br>
 Git for Windows bundles both git, and the gitflow extension together. Furthermore some basic linux command line tools are bundled. Learn about: [[Git Bash commands]]
 
-Install details: [http://uncod.in/blog/installing-msysgit-on-windows7/](http://uncod.in/blog/installing-msysgit-on-windows7/)
+Install details: [http://uncod.in/blog/installing-msysgit-on-windows7/](http://uncod.in/blog/installing-msysgit-on-windows7/)<br>
 Note, I find git bash sufficient. You can use windows command line as an alternative.
 
-Do a onetime git configuration for your machine:
-git config --global user.name "Your Name"
-git config --global user.email "your_email@email.com"
+Do a onetime git configuration for your machine:<br>
+git config --global user.name "Your Name"<br>
+git config --global user.email "your_email@email.com"<br>
 
 
 ### 2. Generate a .pub file
