@@ -12,6 +12,13 @@ This document answers how do we coordinate source code. Another document will fo
 
 Git is a distributed revision control and source code management system. Git allows for complete copies of the source code to reside on each of our development computers, as well as the development server. 
 
+You need to learn Git and gitflow on your own. The rest of the document is a supplemental review.
+
+Video- using gitflow
+
+Git Reference - http://git-scm.com/docs/
+Official git homepage - http://git-scm.com/
+
 ## How to Start Developing
 Initialize your development environment:
 ### 1. Install Git and gitflow
