@@ -55,10 +55,10 @@ $cd C:\path\for\project\folder<br>
 $mkdir .\MyProject, one could cd .\Myproject. <br>
 
 Once inside MyProject you should clone the Git repository:<br>
-$git clone git@beenet.mooo.com:beenet   [This assumes the .pub file has been sent to Matthew, and he has enabled your encrypted access]<br>
-If you are working on Moodle the repository is git@beenet.mooo.com:moodle, but by default you are not working on this.<br>
+$git clone `git@beenet.mooo.com:beenet`   [This assumes the .pub file has been sent to Matthew, and he has enabled your encrypted access]<br>
+If you are working on Moodle the repository is `git@beenet.mooo.com:moodle`, but by default you are not working on this.<br>
 
-The first part of git clone is a _git init_. This adds the .git folder to your current directory. Git then does a number of _git pull_ statements to download the copies of various branches. Also, git clone defines the url used  git@beenet.mooo.com:beenet as the origin, a convenient name for the remote server. 
+The first part of git clone is a _git init_. This adds the .git folder to your current directory. Git then does a number of _git pull_ statements to download the copies of various branches. Also, git clone defines the url used  `git@beenet.mooo.com:beenet` as the origin, a convenient name for the remote server. 
 
 You then want to run _git flow init_ using all the defaults to setup the gitflow.
 
@@ -142,5 +142,5 @@ We are leveraging a git extension called gitflow. All gitflow does is call stand
 We have two git version control repositories. One called beenet which as Flask, Python, API, UI, and static webpage elements. The other is moodle and is just for Moodle, and moodle plugins (PHP). <br>
 The addresses for these are:<br>
 
-git@beenet.mooo.com:beenet<br>
-git@beenet.mooo.com:moodle<br>
+`git@beenet.mooo.com:beenet`<br>
+`git@beenet.mooo.com:moodle`<br>
