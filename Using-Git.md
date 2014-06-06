@@ -15,14 +15,14 @@ Git is a distributed revision control and source code management system. Git all
 
 You need to learn Git and gitflow on your own. The rest of the document is a supplemental review.
 
-The original gitflow article - [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
-Official gitflow documentation - [https://github.com/nvie/gitflow](https://github.com/nvie/gitflow)
-A video on gitflow - [http://vimeo.com/16018419](http://vimeo.com/16018419)
+The original gitflow article - [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/) <br>
+Official gitflow documentation - [https://github.com/nvie/gitflow](https://github.com/nvie/gitflow)<br>
+A video on gitflow - [http://vimeo.com/16018419](http://vimeo.com/16018419)<br>
 
-Official git homepage - [http://git-scm.com/](http://git-scm.com/)
-The Git Reference - [http://git-scm.com/docs/](http://git-scm.com/docs/)
-Learn about types of git workflows - [https://www.atlassian.com/git/workflows](https://www.atlassian.com/git/workflows)
-Try out git - [https://try.github.io/levels/1/challenges/1](https://try.github.io/levels/1/challenges/1) [Note this does not use gitflow]
+Official git homepage - [http://git-scm.com/](http://git-scm.com/)<br>
+The Git Reference - [http://git-scm.com/docs/](http://git-scm.com/docs/)<br>
+Learn about types of git workflows - [https://www.atlassian.com/git/workflows](https://www.atlassian.com/git/workflows)<br>
+Try out git - [https://try.github.io/levels/1/challenges/1](https://try.github.io/levels/1/challenges/1) [Note this does not use gitflow]<br>
 
 ## How to Start Developing
 Initialize your development environment:
