@@ -1,5 +1,6 @@
 ## Developer Introduction
 Hello Developer,
+[[#Foo|…]] 
 
 This is an introduction to using Git and gitflow with the BEENet Platform being build by Global AEBD. You may also hear that we are in the BEE DLT development phase (BEE= Boosting Entrepreneurial Empowerment; DLT = Distance Learning and Training).
 
@@ -19,6 +20,7 @@ Video- using gitflow
 Git Reference - http://git-scm.com/docs/
 Official git homepage - http://git-scm.com/
 
+{{anchor|Foo}}
 ## How to Start Developing
 Initialize your development environment:
 ### 1. Install Git and gitflow
