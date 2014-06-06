@@ -1,6 +1,6 @@
 ## Developer Introduction
 Hello Developer,
-[[#2-generate-a-pub-file|Foo]]
+[[Foo|#2-generate-a-pub-file]]
 
 This is an introduction to using Git and gitflow with the BEENet Platform being build by Global AEBD. You may also hear that we are in the BEE DLT development phase (BEE= Boosting Entrepreneurial Empowerment; DLT = Distance Learning and Training).
 
