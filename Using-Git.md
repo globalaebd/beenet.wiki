@@ -158,7 +158,7 @@ The addresses for these are:<br>
 `git@beenet.mooo.com:beenet`<br>
 `git@beenet.mooo.com:moodle`<br>
 
-In gitflow, the basic premise is that you develop features inside feature branches. These feature branches get merged into develop. You may make changes directly on the develop branch, but be careful. Develop is the branch that every other branch starts from, and if you make a change the corrupts develop, you need to revert it or fix the change before someone else pulls from it. You may not make changes to the master branch, this is done my lead developers after we have reached a few development milestones.
+In gitflow, the basic premise is that you develop features inside feature branches. These feature branches get merged into develop. You may make changes directly on the develop branch, but be careful. Develop is the branch that every other branch starts from, and if you make a change that corrupts develop, you need to revert it or fix the change before someone else pulls from it. You may not make changes to the master branch, this is done by lead developers after we have reached a few development milestones.
 
 You start by working on your own feature, that will eventually be merged into the develop branch. Start with this command:<br>
 `git flow feature start BranchName` → This creates a branch called _feature/BranchName_
