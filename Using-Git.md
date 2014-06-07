@@ -150,10 +150,37 @@ followed by a <br>
 `git push origin [BranchName]`<br>
 
 ## Gitflow Basics
-We are leveraging a git extension called gitflow. All gitflow does is call standard git commands in highly common sequence.
+We are leveraging a git extension called gitflow. All gitflow does is call standard git commands in highly common sequences. Makes sure you understand the workflow of gitflow: [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
 
-We have two git version control repositories. One called beenet which as Flask, Python, API, UI, and static webpage elements. The other is moodle and is just for Moodle, and moodle plugins (PHP). <br>
+We have two git version control repositories. One called beenet which is Flask, Python, API, UI, and static webpage elements. The other is moodle and is just for Moodle, and moodle plugins (PHP). <br>
 The addresses for these are:<br>
 
 `git@beenet.mooo.com:beenet`<br>
 `git@beenet.mooo.com:moodle`<br>
+
+In gitflow, the basic premise is that you develop features inside feature branches. These feature branches get merged into develop. You may make changed directly on develop, but be careful. Develop is the branch that every other branch starts from, and if you make a change the corrupts develop, you need to revert it or fix the change before someone else pulls from it.
+
+You start work on your own feature, that will eventually be merged into the develop branch. Start with this command:
+`git flow feature start BranchName` → This creates a branch called _feature/BranchName_
+
+Starting the feature automatically creates a new branch from develop, does a branch _checkout_ (loads the files for this version to your working directory, and switches you to that branch.
+
+You can then work on your feature. To save the state of your working directory along the way you use: <br>
+`git commit -m “Describe what you've done”`<br>
+(if you made new files, git may complain, check git status for info).
+
+You can let others start working on you feature by doing:<br>
+`git push origin feature/BranchName`
+
+In this way others can do a:<br>
+`git pull feature/BranchName`
+
+If you have to switch from one branch to another, then you use git checkout:<br>
+`git checkout feature/OtherBranch `<br>
+This replaces the files in your working directory . It is a good idea to use git pull feature/OtherBranch first to make sure you have the latest copy of this branch downloaded to your local computer, otherwise you may being working on an outdated version (forcing you to do a merge later when you push it to origin).
+
+You can return to your origional brach with:<br>
+`git checkout feature/BranchName`
+
+After you finish coding, and do a final git commit you can end this feature branch and merge it into the develop branch with:<br>
+`git flow feature stop BranchName` → This deletes the branch BranchName and merges it into develop
