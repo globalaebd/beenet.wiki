@@ -62,8 +62,9 @@ He will notify you when you have read and write access to the repositories. You 
 
 ### 3. Initialize the Project Files
 From Git Bash:<br>
-$cd C:\path\for\project\folder<br>
-$mkdir .\MyProject, one could cd .\Myproject. <br>
+`$cd C:\path\for\project\folder`<br>
+`$mkdir .\MyProject`<br>
+`$cd .\Myproject` <br>
 
 Once inside MyProject you should clone the Git repository:<br>
 $git clone `git@beenet.mooo.com:beenet`   [This assumes the .pub file has been sent to Matthew, and he has enabled your encrypted access]<br>
