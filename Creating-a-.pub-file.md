@@ -8,7 +8,7 @@ If you have one already, send me that one.<br>
 
 For reference you may use: [https://help.github.com/articles/generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys) – Steps 1 & 2
 
-Steps:
+Steps: <br>
 Open Git Bash.<br>
 ssh-keygen -t rsa -C "your_email@example.com"<br>
 Keep the default suggested location for your .pub file, or Git Bash won't be able to authenticate properly on Windows.<br>
