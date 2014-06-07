@@ -150,7 +150,7 @@ followed by a <br>
 `git push origin [BranchName]`<br>
 
 ## Gitflow Basics
-We are leveraging a git extension called gitflow. All gitflow does is call standard git commands in highly common sequences. Makes sure you understand the workflow of gitflow: [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
+We are leveraging a git extension called gitflow. All gitflow does is call standard git commands in highly common sequences. Make sure you understand the workflow of gitflow: [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/)
 
 We have two git version control repositories. One called beenet which is Flask, Python, API, UI, and static webpage elements. The other is moodle and is just for Moodle, and moodle plugins (PHP). <br>
 The addresses for these are:<br>
@@ -158,7 +158,7 @@ The addresses for these are:<br>
 `git@beenet.mooo.com:beenet`<br>
 `git@beenet.mooo.com:moodle`<br>
 
-In gitflow, the basic premise is that you develop features inside feature branches. These feature branches get merged into develop. You may make changed directly on develop, but be careful. Develop is the branch that every other branch starts from, and if you make a change the corrupts develop, you need to revert it or fix the change before someone else pulls from it.
+In gitflow, the basic premise is that you develop features inside feature branches. These feature branches get merged into develop. You may make changes directly on the develop branch, but be careful. Develop is the branch that every other branch starts from, and if you make a change the corrupts develop, you need to revert it or fix the change before someone else pulls from it. You may not make changes to the master branch, this is done my lead developers after we have reached a few development milestones.
 
 You start work on your own feature, that will eventually be merged into the develop branch. Start with this command:
 `git flow feature start BranchName` → This creates a branch called _feature/BranchName_
