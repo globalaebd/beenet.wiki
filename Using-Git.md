@@ -13,7 +13,7 @@ Learn how to contribute to the BEENet project with Git.
 ***
 ## Developer Introduction
 
-This is an introduction to using Git and gitflow with the BEENet Platform being build by Global AEBD. You may also hear that we are in the BEE DLT development phase (BEE= Boosting Entrepreneurial Empowerment; DLT = Distance Learning and Training).
+This is an introduction to using Git and gitflow with the BEENet Platform being built by Global AEBD. You may also hear that we are in the BEE DLT development phase (BEE= Boosting Entrepreneurial Empowerment; DLT = Distance Learning and Training).
 
 Please send any questions or comments to:
 Matthew Zamora  - mzamora@globalaebd.org
@@ -27,11 +27,6 @@ Git is a distributed revision control and source code management system. Git all
 You need to learn Git and gitflow on your own. The rest of the document is a supplemental review.
 Be aware that git has a high learning curve. Don't get frustrated, but start looking for non-technical information first.
 
-The original gitflow article - [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/) <br>
-Official gitflow documentation - [https://github.com/nvie/gitflow](https://github.com/nvie/gitflow)<br>
-A video on gitflow - [http://vimeo.com/16018419](http://vimeo.com/16018419)<br>
-Gitflow cheatsheet - [http://danielkummer.github.io/git-flow-cheatsheet/](http://danielkummer.github.io/git-flow-cheatsheet/)
-
 Official git homepage - [http://git-scm.com/](http://git-scm.com/)<br>
 The Git Reference - [http://git-scm.com/docs/](http://git-scm.com/docs/)<br>
 Learn about types of git workflows - [https://www.atlassian.com/git/workflows](https://www.atlassian.com/git/workflows)<br>
@@ -39,8 +34,13 @@ Try out git - [https://try.github.io/levels/1/challenges/1](https://try.github.i
 A great plain-English description of git (video) - [Jessica Kerr "Git Happens"](http://www.youtube.com/watch?v=Dv8I_kfrFWw)<br>
 Git for Humans, difficult to hear, but it seems like a good video -[http://www.youtube.com/watch?v=gp6v7AXQQTY](http://www.youtube.com/watch?v=gp6v7AXQQTY)<br>
 
+The original gitflow article - [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/) <br>
+Official gitflow documentation - [https://github.com/nvie/gitflow](https://github.com/nvie/gitflow)<br>
+A video on gitflow - [http://vimeo.com/16018419](http://vimeo.com/16018419)<br>
+Gitflow cheatsheet - [http://danielkummer.github.io/git-flow-cheatsheet/](http://danielkummer.github.io/git-flow-cheatsheet/)
+
 ## How to Start Developing
-Initialize your development environment. I am using Windows and the instructions are for Windows. Please see the git or gitflow documentation for instructions on installing to other operating systems.
+Initialize your development environment. I am using Windows and these instructions are for Windows. Please see the git or gitflow documentation for instructions on installing to other operating systems.
 
 ### 1. Install Git and gitflow
 Get 'Git for Windows', aka msysgit. Click the big download button. <br>
@@ -48,7 +48,7 @@ Get 'Git for Windows', aka msysgit. Click the big download button. <br>
 Git for Windows bundles both git, and the gitflow extension together. Furthermore some basic linux command line tools are bundled. Learn about: [[Git Bash commands]]
 
 Install details: [http://uncod.in/blog/installing-msysgit-on-windows7/](http://uncod.in/blog/installing-msysgit-on-windows7/)<br>
-Note, I find git bash sufficient. You can use windows command line as an alternative.
+I have not yet found a need to use git from the Windows command line. Rather, Git Bash is all one needs. You may use windows command line as an alternative.
 
 Do a onetime git configuration for your machine:<br>
 git config --global user.name "Your Name"<br>
