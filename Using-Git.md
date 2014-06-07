@@ -4,9 +4,9 @@ Hello Developer<br>
 ***
 
 [How to Start Developing](#how-to-start-developing)<br>
-* [1. Install Git and gitflow](#1-install-git-and-gitflow)<br>
-* [2. Generate a .pub file](#2-generate-a-pub-file)<br>
-* [3. Initialize the Project Files](#3-initialize-the-project-files)<br>
+-[1. Install Git and gitflow](#1-install-git-and-gitflow)<br>
+-[2. Generate a .pub file](#2-generate-a-pub-file)<br>
+-[3. Initialize the Project Files](#3-initialize-the-project-files)<br>
 [Git Basics](#git-basics)<br>
 [Gitflow Basics](#gitflow-basics)<br>
 
