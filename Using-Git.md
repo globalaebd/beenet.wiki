@@ -99,42 +99,42 @@ Then, if they looked inside README.txt they would see the text:<br>
 It is important to know that git stores a full copy of all the contents from a branch on your local machine when you use a git pull command. This copy came from the remote development server. By default the remote server you work with is called _origin_. 
 
 When you want to work on a feature you would pull the latest version of that branch from the server, if it exists, like so:<br>
-git pull [Branch name, eg. feature/AnotherBranch, master, or develop]
+`git pull [Branch name, eg. feature/AnotherBranch, master, or develop]`
 
 git pull is a downloading process that loads the latest version of that branch onto your local machine (it will be encoded inside a hidden (on Windows) .git folder).
 
 You would then switch into that branch by using:<br>
-git checkout [Branch name]
+`git checkout [Branch name]`
 
 When you switch into a branch, you will see the files in your folder changed to match how they look in the version from that branch. The folder that has these files is called your Working Directory. Like any folder, the working directory lets you manually edit any file you want. 
 
-So you are editing some files, doing some coding, adding some graphics, etc. and you reach a good saving point, or sharing point. Now is a time to take a snapshot of your Working Directory and add it to the head,  that is the latest version of a given branch. You thus would commit your changes to that branch.<br>
+So you are editing some files, doing some coding, adding some graphics, etc. and you reach a good saving point, or sharing point. Now is a time to take a snapshot of your Working Directory and add it to the `HEAD`, that is the latest version of the given branch you are on. You thus would _commit_ your changes to that branch.<br>
 You type:<br>
-git commit -m “A message about what you did goes here”<br>
+`git commit -m “A message about what you did goes here”`<br>
 
 This saves a version of what you did to the head of the branch you are currently in. <br>
-Type git status to find out if you need to add or remove files that your current branch thinks are relevant from your working directory.<br>
+Type _git status_ to find out if you need to add or remove files that your current branch thinks are relevant from your working directory.<br>
 For example, if you created a new file, README_AGAIN.txt in a text editor and saved it in your working directory, you would have to type:<br>
-git add README_AGAIN.txt<br>
-or git add .             (to add all new files at once)<br>
-or you may need to git rm [Filename] to remove a file if a file has been deleted from the origin version of the branch you pulled. <br>
-You do the git add __ or git rm __ before the git commit, and git will complain if there are any problems. <br>
-Again, it never hurts to run git status.<br>
+`git add README_AGAIN.txt`<br>
+or `git add .`             (to add all new files at once)<br>
+or you may need to `git rm [Filename]` to remove a file if a file has been deleted from the _origin_ version of the branch you pulled. <br>
+You do the _git add ___ or _git rm ___ before the _git commit_, and git will complain if there are any problems. <br>
+Again, it never hurts to run _git status_.<br>
 
-After a git commit, you have saved your version of the source code to the branch on your local computer. But it is neither backed up on the server, nor shared with others yet.
+After a _git commit_, you have saved your version of the source code to the branch on your local computer. But it is neither backed up on the server, nor shared with others yet.
 
-To share a branch with the remote server often named origin you must type.<br>
-git push origin [Branch name eg. feature/NewestBranch]
+To share a branch with the remote server, typically named _origin_, you must type.<br>
+`git push origin [Branch name eg. feature/NewestBranch]`
 
-Now some other developer can run: git pull feature/NewestBranch<br>
-to download, then git checkout feature/NewestBranch to populate their working directory with the files the original developer had.<br>
+Now some other developer can run: `git pull feature/NewestBranch`<br>
+to download, then `git checkout feature/NewestBranch` to populate their working directory with the files the original developer had.<br>
 
 Now two developers may have full copies of feature/NewestBranch in their working directories. But if they both start making changes, this will lead to conflicts when pushing to the origin. <br>
-The first person to push will be able to push successfully, but then the second person to push will be behind. The branch will have diverged, and must be merged.<br>
+The first person to push will be able to push successfully, but then the second person to try and push will be behind. The branch will have diverged, and must be merged.<br>
 If you try to push now, you will get an error saying your version of the branch has diverged from the origin. Then you must type either:<br>
-git merge [Branch Name]<br>
+`git merge [Branch Name]`<br>
 or<br>
-git mergetool [BranchName] – for the graphical version<br>
+`git mergetool [BranchName]` – for the graphical version<br>
 
 git merge will add a conflict that makes you pick which version you want, or rewrite both completely. In the text of the file the conflict looks like this:<br>
 
@@ -145,9 +145,9 @@ git merge will add a conflict that makes you pick which version you want, or rew
 `>>>>>>> BranchName`<br>
 
 You must resolve all these conflicts then do a <br>
-git commit -m “”<br>
+`git commit -m “Message here about merging”`<br>
 followed by a <br>
-git push origin [BranchName]<br>
+`git push origin [BranchName]`<br>
 
 ## Gitflow Basics
 We are leveraging a git extension called gitflow. All gitflow does is call standard git commands in highly common sequence.
