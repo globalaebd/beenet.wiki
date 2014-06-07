@@ -1,8 +1,8 @@
-## Developer Introduction
-Hello Developer<br>
+Learn how to contribute to the BEENet project with Git.
 
 ***
-
+### Sections
+[Developer Introduction](#developer-introduction)
 [How to Start Developing](#how-to-start-developing)<br>
 -[1. Install Git and gitflow](#1-install-git-and-gitflow)<br>
 -[2. Generate a .pub file](#2-generate-a-pub-file)<br>
@@ -11,7 +11,7 @@ Hello Developer<br>
 [Gitflow Basics](#gitflow-basics)<br>
 
 ***
-
+## Developer Introduction
 
 This is an introduction to using Git and gitflow with the BEENet Platform being build by Global AEBD. You may also hear that we are in the BEE DLT development phase (BEE= Boosting Entrepreneurial Empowerment; DLT = Distance Learning and Training).
 
