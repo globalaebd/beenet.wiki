@@ -1,26 +1,27 @@
-I have not yet found a need to use git from the Windows command line. Rather, Git Bash is all one needs. Git Bash is a linux command line like environment that will give you access to 
-linux commands:
-mkdir – make directory
-cd – change directory
-ls – list contents of directory
+Git Bash is a linux command line like environment (aka, a shell) that will give you access to some common
+linux commands. The most relevant are: <br>
+mkdir – make directory<br>
+cd – change directory<br>
+ls – list contents of directory<br>
+mv C:/source C:/destination  - Allows you to move, or rename a file/directory<br>
 
-eg. Go from desctop to C:\Stuff
-C\Users\Tom\Desktop
-$ cd C:\Stuff
-C\Stuff
-$
+eg. Go from desktop to C:\Stuff<br>
+C\Users\Tom\Desktop<br>
+`$ cd C:\Stuff`<br>
+C\Stuff<br>
+`$`<br>
 
-eg. mkdir
-C\Stuff
-$mkdir .\MyProject   (.\ means from within current folder, same as typing mkdir C:\Stuff\MyProject)
+eg. mkdir<br>
+C\Stuff<br>
+`$mkdir .\MyProject`   (.\ means from within current folder, same as typing mkdir C:\Stuff\MyProject)<br>
 
-git commands, eg.-
-git status
-git push
-git pull
-git commit -m “”
+git commands, eg.-<br>
+git status<br>
+git push<br>
+git pull<br>
+git commit -m “”<br>
 
-git flow commands, eg.-
-git flow start feature NewBranch
-git flow stop feature NewBranch
+git flow commands, eg.-<br>
+git flow start feature NewBranch<br>
+git flow stop feature NewBranch<br>
 
