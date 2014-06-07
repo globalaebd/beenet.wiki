@@ -160,10 +160,10 @@ The addresses for these are:<br>
 
 In gitflow, the basic premise is that you develop features inside feature branches. These feature branches get merged into develop. You may make changes directly on the develop branch, but be careful. Develop is the branch that every other branch starts from, and if you make a change the corrupts develop, you need to revert it or fix the change before someone else pulls from it. You may not make changes to the master branch, this is done my lead developers after we have reached a few development milestones.
 
-You start work on your own feature, that will eventually be merged into the develop branch. Start with this command:
+You start by working on your own feature, that will eventually be merged into the develop branch. Start with this command:<br>
 `git flow feature start BranchName` → This creates a branch called _feature/BranchName_
 
-Starting the feature automatically creates a new branch from develop, does a branch _checkout_ (loads the files for this version to your working directory, and switches you to that branch.
+Starting the feature automatically creates a new branch from develop, does a branch _checkout_ (loads the files for this version to your working directory), and switches you to that branch.
 
 You can then work on your feature. To save the state of your working directory along the way you use: <br>
 `git commit -m “Describe what you've done”`<br>
@@ -177,9 +177,9 @@ In this way others can do a:<br>
 
 If you have to switch from one branch to another, then you use git checkout:<br>
 `git checkout feature/OtherBranch `<br>
-This replaces the files in your working directory . It is a good idea to use git pull feature/OtherBranch first to make sure you have the latest copy of this branch downloaded to your local computer, otherwise you may being working on an outdated version (forcing you to do a merge later when you push it to origin).
+This replaces the files in your working directory . It is a good idea to use `git pull feature/OtherBranch `first to make sure you have the latest copy of this branch downloaded to your local computer, otherwise you may being working on an outdated version (forcing you to do a merge later when you push it to origin).
 
-You can return to your origional brach with:<br>
+You can return to your original branch with:<br>
 `git checkout feature/BranchName`
 
 After you finish coding, and do a final git commit you can end this feature branch and merge it into the develop branch with:<br>
