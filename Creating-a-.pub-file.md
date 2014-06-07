@@ -16,7 +16,7 @@ The location will be: /C/Users/YOUR_USERNAME/.ssh/id_rsa <br>
 
 You will be asked of a passphrase, but entering one is optional.
 
-Make a copy of of you .pub file from C:/Users/YOUR_USERNAME/.ssh/id_rsa<br>
+Make a copy of your .pub file from C:/Users/YOUR_USERNAME/.ssh/id_rsa<br>
 Rename the copy to your first name, and email me this .pub file.<br>
 Matthew Zamora – mzamora@globalaebd.org<br>
 Wait till I say I've granted you read/write access before attempting-<br>
