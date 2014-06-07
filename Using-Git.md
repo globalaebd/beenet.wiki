@@ -70,18 +70,18 @@ Once inside MyProject you should clone the Git repository:<br>
 `$git clone git@beenet.mooo.com:beenet`   [This assumes the .pub file has been sent to Matthew, and he has enabled your encrypted access]<br>
 If you are working on Moodle the repository is `git@beenet.mooo.com:moodle`, but by default you are not working on this.<br>
 
-The first part of git clone is a _git init_. This adds the .git folder to your current directory. Git then does a number of _git pull_ statements to download the copies of various branches. Also, git clone defines the url used  `git@beenet.mooo.com:beenet` as the origin, a convenient name for the remote server. 
+The first part of git clone is a _git init_. This adds the .git folder to your current directory. Git then does a number of _git pull_ statements to download the copies of various branches. Also, _git clone_ defines the url used  `git@beenet.mooo.com:beenet` as the origin, a convenient name for the remote server. 
 
 You then want to run _git flow init_ using all the defaults to setup the gitflow.
 
 After the _git clone_ and _git flow init_ you can:<br>
-$git flow start feature YourBranch<br>
+`$git flow start feature YourBranch`<br>
 *make changes in the working directory, eg. C:\Stuff\MyProject*<br>
-$git status<br>
-$git add .<br>
-$git status<br>
-$git push origin feature/YourBranch ← a push to origin works because clone defined you origin automatically, you can change this origin, or add your own name & url<br>
-$git flow stop feature YourBranch<br>
+`$git status`<br>
+`$git add .`<br>
+`$git status`<br>
+`$git push origin feature/YourBranch` ← a push to _origin _works because clone defined the _origin_ automatically, you can change this origin, or add your own name and url<br>
+`$git flow stop feature YourBranch`<br>
 
 
 ## Git Basics
