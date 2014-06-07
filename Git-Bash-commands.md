@@ -16,12 +16,12 @@ C\Stuff<br>
 `$mkdir .\MyProject`   (.\ means from within current folder, same as typing mkdir C:\Stuff\MyProject)<br>
 
 git commands:<br>
-git status - for your current branch, what is it's state, relative to origin, working directory, and staging area<br>
-git push - upload the last commit of current branch, by default it uploads to origin<br>
-git pull - download the version of the specified, default is current branch, and checkout it, that is load it in your working directory.<br>
-git commit -m “”       -this saves a state of the current branch with a message. These messages ultimately tell the story of development progress<br>
+_git status_ - for your current branch, what is it's state, relative to origin, working directory, and staging area<br>
+_git push_ - upload the last commit of current branch, by default it uploads to origin<br>
+_git pull_ - download the version of the specified, default is current branch, and checkout it, that is load it in your working directory.<br>
+_git commit -m “A brief message here.”_       -this saves a state of the current branch with a message. These messages ultimately tell the story of development progress<br>
 
-git flow commands, eg.-<br>
-git flow start feature NewBranch<br>
-git flow stop feature NewBranch<br>
+git flow commands:<br>
+__git flow start feature NewBranch_<br>_
+_git flow stop feature NewBranch_<br>
 
