@@ -85,17 +85,18 @@ After the _git clone_ and _git flow init_ you can:<br>
 
 
 ## Git Basics
-Git allows for parallel lines of development by working with branches, which are instances of the source code, which may be past versions, or divergent versions of the code in the source files.<br>
+Git allows for parallel lines of development by working with branches, which are instances of the source code. Each branch may represent the code in alternate state, in a past versions (each branch stores it's own past versions from past commits), or divergent versions of the code in the source files.<br>
+
 For example you may be on the master branch and the text in README.txt is:<br>
 “This is Master branch text”
 
 A developer could switch branches by typing:<br>
-git checkout feature/AnotherBranch<br>
+`git checkout feature/AnotherBranch`<br>
 
-then, if they looked inside README.txt they would see the text<br>
+Then, if they looked inside README.txt they would see the text:<br>
 “This is the NEWER branch text”<br>
 
-It is important to know that git stores a full copy of all the contents from a branch on your local machine when you use a git pull command. This copy came from the remote development server, called by default origin. 
+It is important to know that git stores a full copy of all the contents from a branch on your local machine when you use a git pull command. This copy came from the remote development server. By default the remote server you work with is called _origin_. 
 
 When you want to work on a feature you would pull the latest version of that branch from the server, if it exists, like so:<br>
 git pull [Branch name, eg. feature/AnotherBranch, master, or develop]
