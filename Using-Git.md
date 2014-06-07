@@ -80,7 +80,7 @@ After the _git clone_ and _git flow init_ you can:<br>
 `$git status`<br>
 `$git add .`<br>
 `$git status`<br>
-`$git push origin feature/YourBranch` ← a push to _origin _works because clone defined the _origin_ automatically, you can change this origin, or add your own name and url<br>
+`$git push origin feature/YourBranch` ← a push to _origin_ works because clone defined the _origin_ automatically, you can change this origin, or add your own name and url<br>
 `$git flow stop feature YourBranch`<br>
 
 
