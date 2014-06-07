@@ -22,6 +22,6 @@ _git pull_ - download the version of the specified, default is current branch, a
 _git commit -m “A brief message here.”_       -this saves a state of the current branch with a message. These messages ultimately tell the story of development progress<br>
 
 git flow commands:<br>
-__git flow start feature NewBranch_<br>_
+_git flow start feature NewBranch_<br>
 _git flow stop feature NewBranch_<br>
 
