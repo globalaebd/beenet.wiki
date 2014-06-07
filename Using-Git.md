@@ -2,7 +2,7 @@ Learn how to contribute to the BEENet project with Git.
 
 ***
 ### Sections
-[Developer Introduction](#developer-introduction)
+[Developer Introduction](#developer-introduction)<br>
 [How to Start Developing](#how-to-start-developing)<br>
 -[1. Install Git and gitflow](#1-install-git-and-gitflow)<br>
 -[2. Generate a .pub file](#2-generate-a-pub-file)<br>
