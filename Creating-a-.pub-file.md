@@ -31,8 +31,8 @@ How do add your name in detail:
 
 `git clone git@beenet.mooo.com:beenet`<br>
 `git flow init` (use defaults)<br>
-note: If you have not installed gitflow yet, please see [how to install gitflow](https://github.com/globalaebd/beenet/wiki/Using-Git#how-to-install-gitflow).
-you will be on the develop branch after the last command (if not, use git checkout develop)<br>
+note: If you have not installed gitflow yet, please see [how to install gitflow](https://github.com/globalaebd/beenet/wiki/Using-Git#how-to-install-gitflow)<br>
+You will be on the develop branch after the last command (if not, use git checkout develop)<br>
 Open README.txt in a text editor, add your name and save.<br>
 `git commit -m “Added YOUR NAME to the READMD.txt file”`<br>
 `git push origin develop`     - Remember to only ever push to feature branches or develop. The master branch is sacred in gitflow, and we do not normally push to it.<br>
