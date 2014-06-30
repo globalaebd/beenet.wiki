@@ -54,6 +54,43 @@ Do a onetime git configuration for your machine:<br>
 git config --global user.name "Your Name"<br>
 git config --global user.email "your_email@email.com"<br>
 
+<br>
+### How to install gitflow
+Follow the directions at: <br>
+[https://github.com/nvie/gitflow/wiki/Windows](https://github.com/nvie/gitflow/wiki/Windows) – for MSysGit
+
+To summarize this page: 
+
+Copy getopt.exe from util-linux-ng-2.14.1-bin\bin\getopt.exe (The Binaries package you can [download](http://gnuwin32.sourceforge.net/packages/util-linux-ng.htm))
+
+As well as libiconv2.dll and libintl3.dll from util-linux-ng-2.14.1-dep\bin\ (The Dependencies package you can [download](http://gnuwin32.sourceforge.net/packages/util-linux-ng.htm)).
+
+For your convenience these files are also found here:<br>
+https://drive.google.com/file/d/0B7Rm11WHiDzQWTUtVFg1VjkwSkE/edit?usp=sharing
+
+
+Copy these files into C:\Program Files\Git\bin
+
+In Git Bash type:<br>
+cd \C\InstallPATH\   where InstallPATH is a folder to download temporary files
+
+type:<br>
+git clone –recursive git://github.com/nvie/gitflow.git<br>
+cd gitflow<br>
+
+Open a Windows command line (Start button → All Programs → Accessories → Command Prompt)
+- In Windows Vista and higher, right click the Command Prompt and run as Administrator.
+
+In the windows command line type:<br>
+C:\InstallPATH\contrib\msysgit-install.cmd “C:\Program Files\Git”<br>
+
+In git bash, make a permenant link to the git-flow keyword by typing<br>
+ln -s /C/gitflow/git-flow git-flow<br>
+
+You should now be able to use<br>
+`git flow`<br>
+and<br>
+`git flow version`<br>
 
 ### 2. Generate a .pub file
 Please see the page - [[Creating a .pub file]]<br>
