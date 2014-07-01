@@ -3,6 +3,8 @@
 ## First time initialization. <br>
 1. Make sure you have Python 2.7 installed.<br>
 	See: https://www.python.org/downloads/<br>
+        You need to install Flask for python. Please see:<br>
+[http://flask.pocoo.org/docs/installation/#installation](http://flask.pocoo.org/docs/installation/#installation)
 2. You will need a MySQL (the database) instance running.<br>
 	I recommend you install XAMPP and only run the MySQL service (Apache will not be necessary since Flask has a built in server for non-production work). To install XAMPP please see:<br>
 https://www.apachefriends.org/index.html<br>
