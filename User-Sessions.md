@@ -19,5 +19,5 @@ The database is closed with:<br>
 `@app.teardown_appcontext`<br>
 `def return_database_connection(exception):`
 
-To these sessions user registration and a user id will be created.
+These sessions will be complimented by user registration and the creation of a user id, as well as login.
 
