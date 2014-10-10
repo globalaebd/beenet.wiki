@@ -107,7 +107,7 @@ Once inside MyProject you should clone the Git repository:<br>
 `$git clone git@beenet.mooo.com:beenet`   [This assumes the .pub file has been sent to Matthew, and he has enabled your encrypted access]<br>
 If you are working on Moodle the repository is `git@beenet.mooo.com:moodle`, but by default you are not working on this.<br>
 
-The first part of git clone is a _git init_. This adds the .git folder to your current directory. Git then does a number of _git pull_ statements to download the copies of various branches. Also, _git clone_ defines the url used,  `git@beenet.mooo.com:beenet` ,as the _origin_, a convenient name for the remote server. 
+Also, _git clone_ defines the url used,  `git@beenet.mooo.com:beenet` ,as the _origin_, a convenient name for the remote server. 
 
 You then want to run _git flow init_ using all the defaults to setup the gitflow.
 
