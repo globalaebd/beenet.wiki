@@ -2,32 +2,56 @@
 
 ## First time initialization. <br>
 1. Make sure you have Python 2.7 installed.<br>
-	See: https://www.python.org/downloads/<br>
-        You need to install Flask for python. Please see:<br>
-[http://flask.pocoo.org/docs/installation/#installation](http://flask.pocoo.org/docs/installation/#installation)<br>
-In summary-<br>
-Download: [http://python-distribute.org/distribute_setup.py](http://python-distribute.org/distribute_setup.py)<br>
-From command line (start-> search cmd.exe), type:<br>
-python C:/PATHTODOWNLOAD/distribute_setup.py <br>
-Make sure that you are able to call python from cmd, by making sure C:/Python27 is in your environmental variables: [http://www.pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/](http://www.pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/)<br>
+	See: https://www.python.org/downloads/ <br>
+
+If you do not have pip installed on your command line, you will need that.
+First, <br>
+Download: [http://python-distribute.org/distribute_setup.py](http://python-distribute.org/distribute_setup.py)<br><br>
+
+Start your command line, on Windows: &nbsp;start-> search cmd.exe<br>
+
+Make sure that you are able to call `python` from cmd, by making sure `C:/Python27` is in your environmental variables: [http://www.pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/](http://www.pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/)<br><br>
 Once this is done, add `;C:\Python27\Scripts` to your environmental variables (see: pip and distribute on Windows: [http://flask.pocoo.org/docs/installation/#installation](http://flask.pocoo.org/docs/installation/#installation))<br>
 run:<br>
-`easy_install pip`<br>
-`pip install Flask`<br>
+Once python is callable from your command line, type:
+`python C:/PATHTODOWNLOAD/distribute_setup.py` <br><br>
 
-<br>
-<br>
-`(venv)...$pip install flask`<br>
-`(venv)...$pip install flask-script`<br>
-`(venv)...$pip install flask-moment`<br>
-`(venv)...$pip install flask-bootstrap`<br>
-`(venv)...$pip install flask-sqlalchemy`<br>
-`(venv)...$pip install flask-migrate`<br>
-`(venv)...$pip install flask-mail`<br>
-`(venv)...$pip install flask-login`<br>
-`(venv)...$pip install flask-wtf`<br>
-`(venv)...$pip install flask-admin`<br>
-`(venv)...$pip install flask`<br>
+Now install pip by running:<br>
+`easy_install pip`<br>
+
+You should now set up a virtual environment for Python.
+[http://docs.python-guide.org/en/latest/dev/virtualenvs/](http://docs.python-guide.org/en/latest/dev/virtualenvs/)<br>
+A virtual environment, among other things, lets you install specific versions of python packages without interfering with your base python installation.
+
+After you have made a clone of beenet, you should cd (change directory) into the root folder of that project. <br>
+For example:<br>
+
+   
+
+    cd C:/Path/To/Folder/beenet
+
+Now run:<br>
+`virtualenv venv`<br><br>
+
+This will set up an ENV folder under your beenet folder which will hold all of your python module installations.<br><br>
+
+Each time you run this project you would need to activate this virtual environment (this is automated later, keep reading).<br><br>
+
+To activate this project from command line you would run<br>
+
+    C:\Path\To\Folder\beenet> .\ENV\Scripts\activate
+
+which changes your cmd prompt to:<br>
+
+    (ENV) C:\Path\To\Folder\beenet>
+
+You are now able to run the python module installations in the virtual environment.<br><br>
+
+Start by installing Flask. Please see:<br>
+[http://flask.pocoo.org/docs/installation/#installation](http://flask.pocoo.org/docs/installation/#installation)<br><br>
+
+`(venv)...$pip install flask`<br><br>
+Next install all of the dependencies that this project uses. See the requirements.txt file for more details. <br><br>
 `(venv)...$pip install flask-script`<br>
 `(venv)...$pip install flask-moment`<br>
 `(venv)...$pip install flask-bootstrap`<br>
@@ -43,13 +67,13 @@ run:<br>
 https://www.apachefriends.org/index.html<br>
 
 3. Once you have MySQL running, you will need to create the database, and database user.<br>
-Inside the project's beenet\api\scripts\ folder there is a file called config.cfg that has the following entries:<br>
+Inside the project's root folder there is a `config.py` file. It has the following values for these fields. Look at it. USE THE VALUES IN `config.py` ONLY!<br>
 
 DB_Name =  DATABASENAME<br>
 DB_User =  USERNAME<br>
 DB_Pass = PASSWORD<br>
 
-please use those entries in the following steps:<br>
+Please use those entries in the following steps:<br>
 Launch XAMPP Control Panel<br>
 Push Start next to MySQL to launch this service.<br>
 Click on the button called Shell<br>
@@ -64,23 +88,37 @@ Type:<br>
 
 ## Daily Launch
 To launch the application, follow these steps. <br>
-1. Git the latest version of the right branch:<br>
-`git pull origin develop`, or if you have switched to a feature branch<br>
-`git pull origin feature/FeatureName` <br>
-This gets the latest changes to your files from the repository.
-
-2. Start the Flask Development server<br>
-	from a command line (Start-> search cmd.exe)<br>
-	run:<br>
-	`cd C:/path/to/folder/beenet/`                #This changed directory to that path<br>
-	`python beenet.py` <br>
-	Leave this process running because it is the server. You can can now check if the server is running at:    [http://localhost:5000](http://localhost:5000)<br>
-
-	
-2. Launch MySQL. <br>
+###Manual Approach
+ 1. Launch Git Bash.
+ 2. Launch MySQL. <br>
 Open XAMPP Control Panel and push Start next to MySQL. Make sure you have set up the DB User.
 
-4. Make sure your database is up to date, run a migration by visiting:<br>
-[http://localhost:5000/api/scripts/migration](http://localhost:5000/api/scripts/migration)<br>
-– The database migration resets your database to match the latest developments.
-5. You are up and running, start coding!
+ 3. Update the database.
+ From a command line (Start-> search cmd.exe)<br>
+	run:<br>
+	`cd C:/path/to/folder/beenet/`                #This changed directory to that path<br>
+	Run,<br>
+	`python manage.py db upgrade`<br>
+	 The database migration resets your database to match the latest developments.<br>
+ 4. Start the Flask Development server<br>
+	Run,<br>
+	`python manage.py runserver` <br><br>
+	Leave this process running because it is the server. You can can now check if the server is running at:    [http://localhost:5000](http://localhost:5000)<br>
+	
+ 5. Git the latest version of the right branch:<br>
+`git pull origin develop`, or if you have switched to a feature branch<br>
+`git pull origin feature/FeatureName` <br>
+This gets the latest changes to your files from the repository.<br>
+ 8. You are up and running, start coding!
+
+###Automated Approach
+If you operate on Windows, there is an auto launching executable file you may be interested in. <br>
+You can get **StartBEE** here:<br>
+ [https://drive.google.com/file/d/0B8u2H90ql1sPS3ZTWC01bk5ESFE/view?usp=sharing](https://drive.google.com/file/d/0B8u2H90ql1sPS3ZTWC01bk5ESFE/view?usp=sharing)
+ <br>
+ <br>
+ Please read the README.txt in the src folder, because there are some configurations you will have to make to the StartBEE.cfg file.
+By double clicking on StartBee.exe you can launch a number of commonly used development windows and processes.<br>
+It can be configured to only display some of the windows.<br><br>
+
+Let me know if you have any questions: mzamora@globalaebd.org
