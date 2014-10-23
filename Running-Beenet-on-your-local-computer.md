@@ -15,6 +15,29 @@ run:<br>
 `easy_install pip`<br>
 `pip install Flask`<br>
 
+<br>
+<br>
+`(venv)...$pip install flask`<br>
+`(venv)...$pip install flask-script`<br>
+`(venv)...$pip install flask-moment`<br>
+`(venv)...$pip install flask-bootstrap`<br>
+`(venv)...$pip install flask-sqlalchemy`<br>
+`(venv)...$pip install flask-migrate`<br>
+`(venv)...$pip install flask-mail`<br>
+`(venv)...$pip install flask-login`<br>
+`(venv)...$pip install flask-wtf`<br>
+`(venv)...$pip install flask-admin`<br>
+`(venv)...$pip install flask`<br>
+`(venv)...$pip install flask-script`<br>
+`(venv)...$pip install flask-moment`<br>
+`(venv)...$pip install flask-bootstrap`<br>
+`(venv)...$pip install flask-sqlalchemy`<br>
+`(venv)...$pip install flask-migrate`<br>
+`(venv)...$pip install flask-mail`<br>
+`(venv)...$pip install flask-login`<br>
+`(venv)...$pip install flask-wtf`<br>
+`(venv)...$pip install flask-admin`<br>
+
 2. You will need a MySQL (the database) instance running.<br>
 	I recommend you install XAMPP and only run the MySQL service (Apache will not be necessary since Flask has a built in server for non-production work). To install XAMPP please see:<br>
 https://www.apachefriends.org/index.html<br>
