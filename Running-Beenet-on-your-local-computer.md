@@ -6,7 +6,7 @@
 
 If you do not have pip installed on your command line, you will need that.
 First, <br>
-Download: [http://python-distribute.org/distribute_setup.py](http://python-distribute.org/distribute_setup.py)<br><br>
+Download: [https://bootstrap.pypa.io/ez_setup.py](https://bootstrap.pypa.io/ez_setup.py)<br><br>
 
 Start your command line, on Windows: &nbsp;start-> search cmd.exe<br>
 
@@ -14,7 +14,7 @@ Make sure that you are able to call `python` from cmd, by making sure `C:/Python
 Once this is done, add `;C:\Python27\Scripts` to your environmental variables (see: pip and distribute on Windows: [http://flask.pocoo.org/docs/installation/#installation](http://flask.pocoo.org/docs/installation/#installation))<br>
 run:<br>
 Once python is callable from your command line, type:
-`python C:/PATHTODOWNLOAD/distribute_setup.py` <br><br>
+`python C:/PATHTODOWNLOAD/ez_setup.py` <br><br>
 
 Now install pip by running:<br>
 `easy_install pip`<br>
