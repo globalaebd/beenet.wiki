@@ -12,7 +12,6 @@ Start your command line, on Windows: &nbsp;start-> search cmd.exe<br>
 
 Make sure that you are able to call `python` from cmd, by making sure `C:/Python27` is in your environmental variables: [http://www.pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/](http://www.pythoncentral.io/add-python-to-path-python-is-not-recognized-as-an-internal-or-external-command/)<br><br>
 Once this is done, add `;C:\Python27\Scripts` to your environmental variables (see: pip and distribute on Windows: [http://flask.pocoo.org/docs/installation/#installation](http://flask.pocoo.org/docs/installation/#installation))<br>
-run:<br>
 Once python is callable from your command line, type:
 `python C:/PATHTODOWNLOAD/ez_setup.py` <br><br>
 
