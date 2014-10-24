@@ -82,6 +82,7 @@ Type:<br>
 `create database DATABASENAME;                   #Take note of the semicolon.`<br>
 `create user 'USERNAME'@'localhost' identified by 'PASSWORD';`<br>
 `grant all privileges on *.* to 'USERNAME'@'localhost' with grant option;`<br>
+`FLUSH PRIVILEGES;`<br>
 
 
 
