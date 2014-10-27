@@ -32,13 +32,13 @@ For example:<br>
 Now run:<br>
 `virtualenv venv`<br><br>
 
-This will set up an ENV folder under your beenet folder which will hold all of your python module installations.<br><br>
+This will set up an venv folder under your beenet folder which will hold all of your python module installations.<br><br>
 
 Each time you run this project you would need to activate this virtual environment (this is automated later, keep reading).<br><br>
 
 To activate this project from command line you would run<br>
 
-    C:\Path\To\Folder\beenet> .\ENV\Scripts\activate
+    C:\Path\To\Folder\beenet> .\venv\Scripts\activate
 
 which changes your cmd prompt to:<br>
 
