@@ -50,6 +50,8 @@ Start by installing Flask. Please see:<br>
 [http://flask.pocoo.org/docs/installation/#installation](http://flask.pocoo.org/docs/installation/#installation)<br><br>
 
 `(venv)...$pip install flask`<br><br>
+And MySQL for Python (MySQLdb) <br>
+`pip install MySQL-python`<br><br>
 Next install all of the dependencies that this project uses. See the requirements.txt file for more details. <br><br>
 `(venv)...$pip install flask-script`<br>
 `(venv)...$pip install flask-moment`<br>
