@@ -52,6 +52,16 @@ Start by installing Flask. Please see:<br>
 `(venv)...$pip install flask`<br><br>
 And MySQL for Python (MySQLdb) <br>
 `(venv)...$pip install MySQL-python`<br><br>
+
+If you encounter problems, please see:<br>
+[http://stackoverflow.com/questions/12498317/install-mysql-python-in-virtualenv-on-windows-7](http://stackoverflow.com/questions/12498317/install-mysql-python-in-virtualenv-on-windows-7)
+
+In specific you should consider copying the module files and folders inside a global install of MySQL-python ( C:\Python27\Lib\site-packages )
+to the venv folder in your Project directory ( C:\PROJECTLOCATION\beenet\ENV\Lib\site-packages )
+<br>
+<br>You will notice the best place to do a Windows install of MySQL-python is from this fantastic python modules for windows repository:<br>
+[http://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python](http://www.lfd.uci.edu/~gohlke/pythonlibs/#mysql-python)
+<br>
 Next install all of the dependencies that this project uses. See the requirements.txt file for more details. <br><br>
 `(venv)...$pip install flask-script`<br>
 `(venv)...$pip install flask-moment`<br>
