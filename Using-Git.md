@@ -112,13 +112,13 @@ Also, _git clone_ defines the url used,  `git@beenet.mooo.com:beenet` ,as the _o
 You then want to run _git flow init_ using all the defaults to setup the gitflow.
 
 After the _git clone_ and _git flow init_ you can:<br>
-`$git flow start feature YourBranch`<br>
+`$git flow feature start YourBranch`<br>
 *make changes in the working directory, eg. C:\Stuff\MyProject*<br>
 `$git status`<br>
 `$git add .`<br>
 `$git status`<br>
 `$git push origin feature/YourBranch` ← a push to _origin_ works because clone defined the _origin_ automatically, you can change this origin, or add your own name and url<br>
-`$git flow stop feature YourBranch`<br>
+`$git flow feature finish YourBranch`<br>
 
 
 ## Git Basics
