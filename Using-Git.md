@@ -84,8 +84,12 @@ Open a Windows command line (Start button → All Programs → Accessories → C
 In the windows command line type:<br>
 C:\InstallPATH\contrib\msysgit-install.cmd “C:\Program Files\Git”<br>
 
-In git bash, make a permenant link to the git-flow keyword by typing<br>
+In git bash, make a permanent link to the git-flow keyword. The documentation mentions:<br>
 ln -s /C/gitflow/git-flow git-flow<br>
+<br>
+But for me the location was different, and i had to type: <br>
+ln -s '/C/Program Files/Git/bin/git-flow' git-flow <br>
+
 
 You should now be able to use<br>
 `git flow`<br>
