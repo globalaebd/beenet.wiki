@@ -106,6 +106,10 @@ The first time you run you system you need to set up the database tables:<br>
 You also want to populate the database with default values, test users, and test data:<br>
 `python manage.py test`<br>
 *Warning, this is a destructive process that erases and resets the date in the database<br>
+If you are having problems, try manually deleting the tables in mysql. The order in which you delete <br>
+the tables is important, so mess around till you have deleted them all.<br>
+Then retry:<br>
+`python manage.py test`<br>
 
 ## Daily Launch
 To launch the application, follow these steps. <br>
