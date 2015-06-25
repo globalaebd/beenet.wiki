@@ -76,6 +76,7 @@ Next install all of the dependencies that this project uses. See the requirement
 Also, <br>
 `(venv)...$pip install flask-principal`<br>
 `(venv)...$pip install WebOb`<br>
+`(venv)...$pip install pytz`<br>
 
 2. You will need a MySQL (the database) instance running.<br>
 	I recommend you install XAMPP and only run the MySQL service (Apache will not be necessary since Flask has a built in server for non-production work). To install XAMPP please see:<br>
