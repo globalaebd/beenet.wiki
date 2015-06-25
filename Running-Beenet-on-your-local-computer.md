@@ -100,8 +100,12 @@ Type:<br>
 `create user 'USERNAME'@'localhost' identified by 'PASSWORD';`<br>
 `grant all privileges on *.* to 'USERNAME'@'localhost' with grant option;`<br>
 `FLUSH PRIVILEGES;`<br>
-
-
+<br>
+The first time you run you system you need to set up the database tables:<br>
+`python manage.py db upgrade`<br>
+You also want to populate the database with default values, test users, and test data:<br>
+`python manage.py test`<br>
+*Warning, this is a destructive process that erases and resets the date in the database<br>
 
 ## Daily Launch
 To launch the application, follow these steps. <br>
@@ -126,7 +130,7 @@ Open XAMPP Control Panel and push Start next to MySQL. Make sure you have set up
 `git pull origin develop`, or if you have switched to a feature branch<br>
 `git pull origin feature/FeatureName` <br>
 This gets the latest changes to your files from the repository.<br>
- 8. You are up and running, start coding!
+ 8. You are up and running, start coding!<br>
 
 ###Automated Approach
 If you operate on Windows, there is an auto launching executable file you may be interested in. <br>
